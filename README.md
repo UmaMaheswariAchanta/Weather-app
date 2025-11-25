@@ -1,16 +1,44 @@
-# React + Vite
+# 🌤 Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, responsive weather application built with **React + Vite** that uses the **OpenWeatherMap API** to show current weather for any city.
 
-Currently, two official plugins are available:
+The UI changes based on the weather condition:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Dynamic background gradients (Clear, Clouds, Rain, Snow, Mist, Haze, etc.)
+- Different weather icons (sunny, cloudy, rainy, snowy…)
+- Map pin icon to show the current city
+- Search bar with search icon
+- Loading spinner while data is being fetched
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+- 🔍 Search weather by **city name**
+- 🌎 Uses **OpenWeatherMap** current weather API
+- 🎨 Beautiful gradient background that changes with weather
+- 🌤 Weather-specific icons using local images
+- 📍 Map pin icon (Tabler Icons React)
+- ⏳ Loading indicator while fetching data
+- ⚛️ Built with **React**, bundled with **Vite**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠 Tech Stack
+
+- **Frontend:** React, Vite
+- **Styling:** CSS
+- **HTTP Client:** Axios
+- **Icons:** `@tabler/icons-react`
+- **API:** [OpenWeatherMap](https://openweathermap.org/)
+
+---
+
+## 🔑 Setup: OpenWeatherMap API Key
+
+1. Create a free account at [OpenWeatherMap](https://home.openweathermap.org/users/sign_up).
+2. Go to **API keys** and copy your key.
+3. In the project, create a file:
+
+   ```bash
+   src/apiKey.js
